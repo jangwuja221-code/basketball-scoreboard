@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <meta viewport="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="queries.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="content">
+                <div>
+                    <h3 class="team">HOME</h3>
+                    <div class="score" id="home-score">0</div>
+                    <div class="btn">
+                        <button class="score-btn" onclick="homeAdd1()">+1</button>
+                        <button class="score-btn" onclick="homeAdd2()">+2</button>
+                        <button class="score-btn" onclick="homeAdd3()">+3</button>
+                    </div>
+
+                </div>
+                <div>
+                    <h1 class="team">🏀</h1>
+                </div>
+                <div>
+                    <h3 class="team">GUEST</h3>
+                    <div class="score" id="guest-score">0</div>
+                    <div class="btn">
+                        <button class="score-btn" onclick=" guestAdd1()">+1</button>
+                        <button class="score-btn" onclick=" guestAdd2()">+2</button>
+                        <button class="score-btn" onclick=" guestAdd3()">+3</button>
+                    </div>
+                </div>
+            </div>
+            <div class="button-container">
+                <button id="new-game-btn" onclick="newGame()">NEW GAME</button>
+            </div>
+        </div>
+       
+        <script src="index.js"></script>
+    </body>
+</html>
